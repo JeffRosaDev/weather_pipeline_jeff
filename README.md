@@ -33,9 +33,14 @@ OpenWeather API
        │
        ▼
  Docker
-arquitetura_de_dados_draw.png
 ```
 
+## Arquitetura
+
+```md
+## Arquitetura
+
+![Arquitetura do Projeto](arquitetura_de_dados_draw.png)
 ---
 
 # 🚀 Tecnologias Utilizadas
