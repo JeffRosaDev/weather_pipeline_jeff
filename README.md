@@ -33,6 +33,7 @@ OpenWeather API
        │
        ▼
  Docker
+![DAG](arquitetura_de_dados_draw.htm)
 ```
 
 ---
