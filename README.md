@@ -255,7 +255,7 @@ O objetivo deste repositório é exclusivamente educacional, servindo como prát
 
 GitHub: https://github.com/0Jeffo
 
-LinkedIn: https://www.linkedin.com/in/seu-linkedin
+LinkedIn: https://www.linkedin.com/in/jeffsousaa/
 
 ---
 
